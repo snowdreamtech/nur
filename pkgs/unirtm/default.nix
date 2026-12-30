@@ -9,34 +9,34 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "1kdificjxkcwpcbmhjhlbbh0c85rrw386c6nlq27ndn7ycypi5as";
-    x86_64-linux = "0shfbhvsgh5zy9qqnccv92hwmnb6yk75nmnzh9svd1qwqqwzyfag";
-    armv7l-linux = "186im3lal0splfmyixs31kl4d0snl89v1lrafvx24zdj95hv08kj";
-    aarch64-linux = "1gs2gwmraypv1j4knhw2fnlm6z6sh4zi41f6a7n7fh18mvkn45gr";
-    x86_64-darwin = "04vdd4h47dnpn0w3pnyk9fx19254kmdgrc0wkw17wq63kcxngxwd";
-    aarch64-darwin = "0dqaqqydvlvc97nkc8bzj5y3frrbjp7g8mzjkrfg1yg9r7av0a04";
+    i686-linux = "1fcqip81g9pyn34v2f02csxfrm7qvls94jwvqs08yr2crj3nn12x";
+    x86_64-linux = "0qp71lb8lwhvybhv1382qhdvanancp0h2167pzv6fbqbx8rcm7zk";
+    armv7l-linux = "0gcq8n66040s4g7d92cq363csgka92nc8nk6m06wq1id6kccs2h6";
+    aarch64-linux = "0r7a584lk1aisab04xmbm73hj559djvzm1bwyn4h38isvpz21zds";
+    x86_64-darwin = "1qyvvm294kayzhddnqwq63l6wniq82zzhh75hk7fmdpgpm6c3mcd";
+    aarch64-darwin = "1fk9zxb3gvzbrlg8qgx6glp5yvdwvr68rsrwq0liw38ariy1r1x9";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/snowdreamtech/UniRTM/releases/download/v0.45.0/unirtm_0.45.0_linux_386.tar.gz";
-    x86_64-linux = "https://github.com/snowdreamtech/UniRTM/releases/download/v0.45.0/unirtm_0.45.0_linux_amd64.tar.gz";
-    armv7l-linux = "https://github.com/snowdreamtech/UniRTM/releases/download/v0.45.0/unirtm_0.45.0_linux_armv7.tar.gz";
-    aarch64-linux = "https://github.com/snowdreamtech/UniRTM/releases/download/v0.45.0/unirtm_0.45.0_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/snowdreamtech/UniRTM/releases/download/v0.45.0/unirtm_0.45.0_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/snowdreamtech/UniRTM/releases/download/v0.45.0/unirtm_0.45.0_darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/snowdreamtech/UniRTM/releases/download/v0.46.0/unirtm_0.46.0_linux_386.tar.gz";
+    x86_64-linux = "https://github.com/snowdreamtech/UniRTM/releases/download/v0.46.0/unirtm_0.46.0_linux_amd64.tar.gz";
+    armv7l-linux = "https://github.com/snowdreamtech/UniRTM/releases/download/v0.46.0/unirtm_0.46.0_linux_armv7.tar.gz";
+    aarch64-linux = "https://github.com/snowdreamtech/UniRTM/releases/download/v0.46.0/unirtm_0.46.0_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/snowdreamtech/UniRTM/releases/download/v0.46.0/unirtm_0.46.0_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/snowdreamtech/UniRTM/releases/download/v0.46.0/unirtm_0.46.0_darwin_arm64.tar.gz";
   };
   sourceRootMap = {
-    i686-linux = "unirtm_0.45.0_linux_386";
-    x86_64-linux = "unirtm_0.45.0_linux_amd64";
-    armv7l-linux = "unirtm_0.45.0_linux_armv7";
-    aarch64-linux = "unirtm_0.45.0_linux_arm64";
-    x86_64-darwin = "unirtm_0.45.0_darwin_amd64";
-    aarch64-darwin = "unirtm_0.45.0_darwin_arm64";
+    i686-linux = "unirtm_0.46.0_linux_386";
+    x86_64-linux = "unirtm_0.46.0_linux_amd64";
+    armv7l-linux = "unirtm_0.46.0_linux_armv7";
+    aarch64-linux = "unirtm_0.46.0_linux_arm64";
+    x86_64-darwin = "unirtm_0.46.0_darwin_amd64";
+    aarch64-darwin = "unirtm_0.46.0_darwin_arm64";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "unirtm";
-  version = "0.45.0";
+  version = "0.46.0";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
