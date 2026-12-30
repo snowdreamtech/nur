@@ -9,34 +9,34 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "1ls77ds7h6mws9j5vn1p1fk2sqg7dnw9857yahhvvmhdqqg5whd2";
-    x86_64-linux = "0vg6n0gc4fhcfrhx2zcm3nvqp6rk2p1gz2sh8jw8sjnqrxnanc8k";
-    armv7l-linux = "1g5z56c15qabhqy3q9k3ca1ahv4f8a9kkklicyay0s36gmmvxkqj";
-    aarch64-linux = "0yb91d6c32adb7szbnqx00lkbk6hs6870xqfnx2vsqhf4l78scsq";
-    x86_64-darwin = "0r1j9bjcv3jkv5sv3mk59fh1lq1k1wmlzzc4kpiprz6lcqviv0zp";
-    aarch64-darwin = "0x717a6qpddcq19jqxj7clrllnkjx90h0fnnadnk6z8k9dr25qvm";
+    i686-linux = "0ifgwrpp7iq8x27v1rgg0lyx7q59zvjf0k783b55lv41s6i2lshf";
+    x86_64-linux = "1jwinvj5sqj2qnh35cqqqmjf1j1710xsg592lgd746yb3nrb5bsf";
+    armv7l-linux = "112ipy4540yd2f4jb4vjppxd7vff9nrwvq3k4bm91vzsl3slc9xa";
+    aarch64-linux = "0c0490dk16hmnkb3wwsl0pf5zm1n9m20xd3cnm0wjcp7p1pgsrcz";
+    x86_64-darwin = "16w9a9jj7wls7fzhydqha88ah4xzhqxd11b39fr8ji2bjvcv47pd";
+    aarch64-darwin = "1mp82kp662fp5iiad706bcfs5r3sl2lqy7mpq9csh1x0b3x62jd7";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/snowdreamtech/unigo/releases/download/v0.5.0/unigo_0.5.0_linux_386.tar.gz";
-    x86_64-linux = "https://github.com/snowdreamtech/unigo/releases/download/v0.5.0/unigo_0.5.0_linux_amd64.tar.gz";
-    armv7l-linux = "https://github.com/snowdreamtech/unigo/releases/download/v0.5.0/unigo_0.5.0_linux_armv7.tar.gz";
-    aarch64-linux = "https://github.com/snowdreamtech/unigo/releases/download/v0.5.0/unigo_0.5.0_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/snowdreamtech/unigo/releases/download/v0.5.0/unigo_0.5.0_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/snowdreamtech/unigo/releases/download/v0.5.0/unigo_0.5.0_darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/snowdreamtech/unigo/releases/download/v0.5.1/unigo_0.5.1_linux_386.tar.gz";
+    x86_64-linux = "https://github.com/snowdreamtech/unigo/releases/download/v0.5.1/unigo_0.5.1_linux_amd64.tar.gz";
+    armv7l-linux = "https://github.com/snowdreamtech/unigo/releases/download/v0.5.1/unigo_0.5.1_linux_armv7.tar.gz";
+    aarch64-linux = "https://github.com/snowdreamtech/unigo/releases/download/v0.5.1/unigo_0.5.1_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/snowdreamtech/unigo/releases/download/v0.5.1/unigo_0.5.1_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/snowdreamtech/unigo/releases/download/v0.5.1/unigo_0.5.1_darwin_arm64.tar.gz";
   };
   sourceRootMap = {
-    i686-linux = "unigo_0.5.0_linux_386";
-    x86_64-linux = "unigo_0.5.0_linux_amd64";
-    armv7l-linux = "unigo_0.5.0_linux_armv7";
-    aarch64-linux = "unigo_0.5.0_linux_arm64";
-    x86_64-darwin = "unigo_0.5.0_darwin_amd64";
-    aarch64-darwin = "unigo_0.5.0_darwin_arm64";
+    i686-linux = "unigo_0.5.1_linux_386";
+    x86_64-linux = "unigo_0.5.1_linux_amd64";
+    armv7l-linux = "unigo_0.5.1_linux_armv7";
+    aarch64-linux = "unigo_0.5.1_linux_arm64";
+    x86_64-darwin = "unigo_0.5.1_darwin_amd64";
+    aarch64-darwin = "unigo_0.5.1_darwin_arm64";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "unigo";
-  version = "0.5.0";
+  version = "0.5.1";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
