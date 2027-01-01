@@ -9,34 +9,34 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "05cm6wqdk97ixn6alx2zi4mw2n4nrkam8rmpyc5dzhgswrmnar3n";
-    x86_64-linux = "00r1a1il8cqnkzps7cy6iqym90vahw5wwxzhr7cv5syrqm48g5h1";
-    armv7l-linux = "0jgfgn27zxp94b93f6wj4sy23606sza1hzxh310x972w3mh182li";
-    aarch64-linux = "17l8hw6w06xsrkpyi2zjmyz66hwslfb4yr55mzdi18wqis1hxmbb";
-    x86_64-darwin = "06cv8g92dp64wzws2arg9hcfjbqqyvingfi3gwzbr9i3vxcg2jnm";
-    aarch64-darwin = "14flrh4j85yb3h18ap20zbi09zxngirhygjmsw5qzqqppn4lhcfv";
+    i686-linux = "0qfwbd5r9n2f145wadlwmcwv8wh6m9x1rj5mb4ylxi7xy7sm8mj3";
+    x86_64-linux = "0907968qxzmwswbjbf0myv9ncad0larxazqpkhrjs4m28kgw734b";
+    armv7l-linux = "1rn36dcffjyp2sxxzsr3nd6jc16p2c7x2hhbcwp26bjf78jsvg2v";
+    aarch64-linux = "02ldzl46c0sfdkmshxpwxqs71r8hx9arrvgpyzjnnhc9lp5j4cg0";
+    x86_64-darwin = "0s4snv25dq9yiwazjajhbnpp6zrk1bkcsvsyw7fc1ks5ljkzga41";
+    aarch64-darwin = "1bzrq1qsh6w8f0awcb0p31rxissnfrcbbilchkzkjvqasri50kcd";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/snowdreamtech/unipkg/releases/download/v0.2.0/unipkg_0.2.0_linux_386.tar.gz";
-    x86_64-linux = "https://github.com/snowdreamtech/unipkg/releases/download/v0.2.0/unipkg_0.2.0_linux_amd64.tar.gz";
-    armv7l-linux = "https://github.com/snowdreamtech/unipkg/releases/download/v0.2.0/unipkg_0.2.0_linux_armv7.tar.gz";
-    aarch64-linux = "https://github.com/snowdreamtech/unipkg/releases/download/v0.2.0/unipkg_0.2.0_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/snowdreamtech/unipkg/releases/download/v0.2.0/unipkg_0.2.0_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/snowdreamtech/unipkg/releases/download/v0.2.0/unipkg_0.2.0_darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/snowdreamtech/unipkg/releases/download/v0.3.0/unipkg_0.3.0_linux_386.tar.gz";
+    x86_64-linux = "https://github.com/snowdreamtech/unipkg/releases/download/v0.3.0/unipkg_0.3.0_linux_amd64.tar.gz";
+    armv7l-linux = "https://github.com/snowdreamtech/unipkg/releases/download/v0.3.0/unipkg_0.3.0_linux_armv7.tar.gz";
+    aarch64-linux = "https://github.com/snowdreamtech/unipkg/releases/download/v0.3.0/unipkg_0.3.0_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/snowdreamtech/unipkg/releases/download/v0.3.0/unipkg_0.3.0_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/snowdreamtech/unipkg/releases/download/v0.3.0/unipkg_0.3.0_darwin_arm64.tar.gz";
   };
   sourceRootMap = {
-    i686-linux = "unipkg_0.2.0_linux_386";
-    x86_64-linux = "unipkg_0.2.0_linux_amd64";
-    armv7l-linux = "unipkg_0.2.0_linux_armv7";
-    aarch64-linux = "unipkg_0.2.0_linux_arm64";
-    x86_64-darwin = "unipkg_0.2.0_darwin_amd64";
-    aarch64-darwin = "unipkg_0.2.0_darwin_arm64";
+    i686-linux = "unipkg_0.3.0_linux_386";
+    x86_64-linux = "unipkg_0.3.0_linux_amd64";
+    armv7l-linux = "unipkg_0.3.0_linux_armv7";
+    aarch64-linux = "unipkg_0.3.0_linux_arm64";
+    x86_64-darwin = "unipkg_0.3.0_darwin_amd64";
+    aarch64-darwin = "unipkg_0.3.0_darwin_arm64";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "unipkg";
-  version = "0.2.0";
+  version = "0.3.0";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
